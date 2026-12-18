@@ -14,7 +14,7 @@
 ## 👋 Sobre mí
 
 - 🎓 Ingeniero de Sistemas y desarrollador Full-Stack
-- 🔭 Trabajando en **Proteínas Perú** (API + frontend)
+- 🔭 Desarrollando aplicaciones full-stack para **Proteínas Perú** y **Editorial Educativa**
 - 🌱 Profundizando en backend con Node.js, Angular y React
 - 🤖 También me gusta el hardware: IoT con ESP32 y robótica
 - 📍 Lima, Perú 🇵🇪
